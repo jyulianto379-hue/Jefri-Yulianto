@@ -1,0 +1,6 @@
+{
+  "name": "PasarPMI SK",
+  "description": "Marketplace jual beli barang bekas dan kebutuhan komunitas PMI di Slovakia dengan pembayaran Euro dan pengiriman COD atau Packeta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
